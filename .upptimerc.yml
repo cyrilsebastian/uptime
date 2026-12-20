@@ -22,6 +22,7 @@ assignees:
 status-website:
   name: Cyril Sebastian
   introTitle: Monitoring of Cyril's apps and sites.
+  cname: status.cyrilsebastian.com
   introMessage: Live status for everything public-facing.
   navbar:
     - title: Status
